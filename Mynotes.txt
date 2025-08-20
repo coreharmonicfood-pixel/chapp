@@ -1,0 +1,80 @@
+>> ionic start (to create app)
+
+
+
+
+
+
+
+TESTING
+ionic serve
+ionic os 
+ionic android 
+
+Convert icons
+https://convertico.com/icon-resizer/#google_vignette
+
+PWA
+https://ionicframework.com/docs/angular/your-first-app
+
+>> ionic build --prod 
+
+and the www directory will be ready to deploy as a PWA
+
+GITHUB user name
+coreharmonicfood-pixel
+coreharmonicfood@gmail.com
+
+deploy
+>> ionic cap sync
+>> ionic build --prod
+>> firebase deploy
+
+for mobile: 
+ionic cap sync
+ionic cap open ios
+ionic cap open android
+
+FIREBASE: dashboard
+https://console.firebase.google.com/u/0/project/chapp-f1cb2/overview
+
+GITHUB: dashboard
+https://github.com/coreharmonicfood-pixel/chapp
+
+
+
+PYTHON and PDF:
+https://www.freecodecamp.org/news/extract-data-from-pdf-files-with-python/
+https://stackoverflow.com/questions/57939472/what-is-the-best-way-to-extract-data-from-pdf
+
+
+HOW TO EMBED:
+https://learnwithawais.medium.com/how-to-add-and-safely-use-iframe-in-angular-19-with-examples-226e70570bbc
+
+TODOS:
+add entry code (4char sequence)
+map onto text file
+
+emulate download on all devices
+
+
+
+LIGHTHOUSE ANALYSIS
+https://pagespeed.web.dev/analysis/https-chapp-f1cb2-web-app/665fw6v2w8?form_factor=mobile
+
+
+npm install @capacitor/push-notifications
+npx cap sync
+
+After enabling the Push Notifications capability, add the following to your app's AppDelegate.swift:
+
+func application(_ application: UIApplication, didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
+  NotificationCenter.default.post(name: .capacitorDidRegisterForRemoteNotifications, object: deviceToken)
+}
+
+func application(_ application: UIApplication, didFailToRegisterForRemoteNotificationsWithError error: Error) {
+  NotificationCenter.default.post(name: .capacitorDidFailToRegisterForRemoteNotifications, object: error)
+}
+
+npm install @capacitor/splash-screen and statusbar
+npx cap sync

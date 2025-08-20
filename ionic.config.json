@@ -1,5 +1,7 @@
 {
   "name": "ch_MVP",
-  "integrations": {},
+  "integrations": {
+    "capacitor": {}
+  },
   "type": "angular"
 }
